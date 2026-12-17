@@ -13,8 +13,8 @@ Alongside my studies, I build and maintain a personal homelab, work with Linux a
 
 ## Certifications & Badges
 
-<a href="https://credly.com">
-  <img src="./aws-badge.png" alt="AWS Cloud Quest Badge" width="130" />
+<a href="[https://credly.com](https://www.credly.com/users/ayub-gheit/edit/badges/credly)">
+  <img src="./aws-badge.png" alt="AWS Cloud Quest Badge" width="150" />
 </a>
 
 - **AWS Cloud Quest: Cloud Practitioner** — Completed 12 hands-on labs covering EC2, VPC Peering, IAM, RDS, DynamoDB, EFS, and Auto Scaling ([Verify on Credly](https://credly.com)).
