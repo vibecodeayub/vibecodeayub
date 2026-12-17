@@ -13,7 +13,7 @@ Alongside my studies, I build and maintain a personal homelab, work with Linux a
 
 ## Certifications & Badges
 
-<a href="[https://credly.com](https://www.credly.com/users/ayub-gheit/edit/badges/credly)">
+<a href="[https://www.credly.com/users/ayub-gheit/edit/badges/credly]">
   <img src="./aws-badge.png" alt="AWS Cloud Quest Badge" width="150" />
 </a>
 
