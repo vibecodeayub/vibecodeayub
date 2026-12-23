@@ -13,11 +13,21 @@ Alongside my studies, I build and maintain a personal homelab, work with Linux a
 
 ## Certifications & Badges
 
-<a href="https://www.credly.com/badges/38eeef6a-4888-4042-b296-25df10849df1/public_url">
-  <img src="./aws-badge.png" alt="AWS Cloud Quest Badge" width="150" />
-</a>
+<p align="left">
+  <a href="https://www.credly.com/badges/38eeef6a-4888-4042-b296-25df10849df1/public_url">
+    <img src="./aws-badge.png" alt="AWS Cloud Quest: Cloud Practitioner Badge" width="150" />
+  </a>
+  <a href="https://www.credly.com/badges/bb061019-bc18-4466-a6b3-7dfe34bdbf2a/public_url">
+    <img src="./aws-genai-badge.png" alt="AWS Educate: Introduction to Generative AI Badge" width="150" />
+  </a>
+  <a href="https://www.credly.com/badges/076c068c-d231-4887-ab14-18505b575f60/public_url">
+    <img src="./aws-ml-badge.png" alt="AWS Educate: Machine Learning Foundations Badge" width="150" />
+  </a>
+</p>
 
 - **AWS Cloud Quest: Cloud Practitioner** — Completed 12 hands-on labs covering EC2, VPC Peering, IAM, RDS, DynamoDB, EFS, and Auto Scaling ([Verify on Credly](https://www.credly.com/badges/38eeef6a-4888-4042-b296-25df10849df1/public_url)).
+- **AWS Educate: Introduction to Generative AI** — Explored foundation models, prompt engineering, and generative AI application workflows across Amazon Bedrock, Amazon Q, and AWS Trainium & Inferentia ([Verify on Credly](https://www.credly.com/badges/bb061019-bc18-4466-a6b3-7dfe34bdbf2a/public_url)).
+- **AWS Educate: Machine Learning Foundations** — Covered supervised & unsupervised learning, feature engineering, train/validation/test splitting, overfitting control, and deploying ML models with Amazon SageMaker ([Verify on Credly](https://www.credly.com/badges/076c068c-d231-4887-ab14-18505b575f60/public_url)).
 
 ---
 
